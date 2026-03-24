@@ -1,0 +1,12 @@
+{
+    "display_name": "Party Status Tracker",
+    "version": "3.0.0",
+    "description": "Hiển thị tracker cho nhiều nhân vật từ các <status> block. Parse từ raw message text trước khi ST render markdown.",
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "custom",
+    "homePage": "",
+    "auto_update": false
+}
